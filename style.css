@@ -1,0 +1,206 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafdfa ;
+    color:#351c0e;
+}
+h1{
+color: #4a5d4e;
+font-size: 36px;
+text-align: center;
+}
+
+h3{
+color:#6b4226;
+}
+p{
+font-size: 18px;
+line-height: 1.5;
+}
+button{
+    background-color: #f9c0cb;
+    color : #2d5a27 ;
+padding: 8PX 14PX;
+border:none;
+border-radius: 6px;
+font-weight: 700;
+cursor: pointer;
+transition: 0.3s;
+}
+button:hover {
+    background-color: #fe8fa6;
+}
+a {
+color :#922eb4;
+text-decoration: underline;
+}
+
+h1{
+margin-bottom: 25px;
+display: flex;
+align-items: center;
+gap:8px;
+justify-content: center;
+font-size: 22;
+margin: 0 auto 25px;
+white-space: nowrap;
+padding: 0;
+}
+h2,
+h3,
+p {
+  margin-bottom: 14px;
+  margin-top: 12px;
+}
+ul li {
+    margin-bottom: 10px;
+}
+#hero {
+    background-color: bisque;
+padding: 15px 20px;
+border-radius: 6px;
+}
+.highlight {
+    color :#581845;
+    font-weight: bold ;
+}
+.card{
+    background-color:#fafdfa ;
+    padding: 12px 20px;
+    margin-top: 10px;
+    border-radius:6px ;
+}
+label{
+    font-weight: bold;
+    display: block;
+    margin-bottom: 7px;
+}
+input {
+
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #5c5b5b;
+    border-radius: 2px;
+}
+input:focus {
+outline: none;
+border-color: #4682b4;
+background-color :#FAFAFA;
+}
+
+.flower-icon {
+width : 188px;
+height: auto;
+vertical-align: middle;
+padding: 0;
+margin: 0;
+}
+#toggle-food {
+display: none;
+}
+.food-gallerys{
+display: none;
+margin-top: 20px;
+margin-bottom: 30px;
+width: 100%;
+
+}
+#toggle-food:checked ~ .food-gallerys {
+    display: flex;
+flex-wrap: wrap;
+    gap :10px;
+    justify-content: center;
+    width: 100%;
+}
+.food-btn {
+    display: inline-block;
+background-color: #f9c0cb;
+color: #2d5a27;
+padding: 8px 14px;
+border: none;
+border-radius: 6px;
+font-weight: 700;
+cursor: pointer;
+transition: 0.3;
+}
+.food-btn:hover {
+background-color: #fe8fa6;
+}
+.food-gallerys img {
+width: 100%;
+border-radius: 14px;
+height: 160px;
+object-fit: cover;
+}
+.food-gallerys > div {
+width: 30%;
+text-align: center;
+}
+.flower {
+width: 350px;
+position: relative;
+float: right;
+margin-left: auto;
+display: block;
+position: absolute;
+margin-bottom: 190px;
+margin-top: -170px;
+right: 0px;
+
+}
+.animee{
+display: flex;
+justify-content: space-between;
+align-items: stretch;
+}
+.animee > div{
+width: 30%;
+text-align: center;
+}
+.animee img{
+width: 100%;
+height: 100%;
+min-height:400px ;
+object-fit: cover;
+border-radius: 14px;
+}
+.anime-paper {
+    object-position: 96% center ;
+}
+.Meetings-gallery{
+display: flex;
+float: right;
+align-items: flex-end;
+flex-direction: column;
+margin-left: 35px;
+margin-right: 110px;
+margin-top: 40px;
+gap: 20px;
+}
+.Meetings-gallery img {
+width: 240px;
+height: 140px;
+object-fit: cover;
+border-radius: 14px;
+
+}
+.Meetings-gallery img.shifted-center {
+    transform: translateX(-115px);
+}
+#message {
+    color: #4a5d4e !important;
+    font-weight: bold;
+}
+
+.subtitle{
+    color: #581845;
+    font-weight:bold;
+}
+.product-card{
+background-color: #faf5f0;
+border: 1px solid #ccc;
+border-radius: 5px;
+padding: 15px;
+margin-bottom: 10px;
+}
